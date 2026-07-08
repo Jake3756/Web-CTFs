@@ -1,0 +1,10 @@
+first :
+when we open the inspect page to see the source cod eof the page we get mystirous comment :'<!-- ABGR: Wnpx - grzcbenel olcnff: hfr urnqre "K-Qri-Npprff: lrf" -->'
+
+this is a ROT13 encryption which i used  a python program to decrypt it and i got the following message :'<!-- NOTE: Jack - temporary bypass: use header "X-Dev-Access: yes" -->'
+
+then all i had to do is open burp suite then turn on the interception and then when type the given email :'ctf-player@picoctf.org' ,with a random password :'password'
+
+after that press login and get the http request we add the line :'X-Dev-Access: yes'
+
+at the end of the request to get the flag:'picoCTF{brut4_f0rc4_3e21b3a3}'
